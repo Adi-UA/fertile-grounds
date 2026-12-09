@@ -91,6 +91,8 @@ Compatible with Sodium, Iris, Farmer's Delight, AppleSkin, etc., and plays nicel
 
 Fertile Grounds 2.0 runs on Minecraft **26.1, 26.2, 26.3, 1.21.11, 1.21.10, 1.21.1, and 1.20.1** on **Fabric** with [Fabric API](https://modrinth.com/mod/fabric-api), **NeoForge**, and **Forge**, whose jars need nothing else (on 26.1, they need Minecraft 26.1.2). On 1.20.1 there are Fabric and Forge jars, and a NeoForge jar is TBD. Jade tooltips work on Fabric and NeoForge, and on 1.20.1 on Fabric and Forge, since Jade has no Forge build for the newer versions. Older Minecraft scrambles its code and lacks some newer blocks, so 1.20.1 and 1.21.x stay on 2.0; new features after that come to 26.1 and newer. On 1.21.1 and 1.20.1 a few details differ: for example, the Empty Fairy Hotel takes Glow Berries instead of a Firefly Bush.
 
+Running a server? [RealisticNode](https://realisticnode.com/fertilegrounds) gives 30% off your first month with code `FERTILEGROUNDS` (partner code, no commission).
+
 ## For modpack makers
 
 Every number is a gamerule, and crops and flowers come from tags, so modded content works without code. The [guide](docs/GUIDE.md#settings-and-commands) lists every setting with a ready-to-paste command, and [docs/DETAILS.md](docs/DETAILS.md) has the exact numbers, recipes, and tags.
@@ -110,3 +112,9 @@ All the code is also always open source on [GitHub](https://github.com/Adi-UA/fe
 ## Feedback and license
 
 Found a bug or have an idea? [Open an issue](https://github.com/Adi-UA/fertile-grounds/issues/new/choose), or share your farm in [Discussions](https://github.com/Adi-UA/fertile-grounds/discussions). MIT licensed, see [LICENSE](LICENSE).
+
+## Server hosting
+
+[![RealisticNode server hosting](docs/media/realisticnode_banner.png)](https://realisticnode.com/fertilegrounds)
+
+Code `FERTILEGROUNDS` gives 30% off your first month. Partner code, no commission.
