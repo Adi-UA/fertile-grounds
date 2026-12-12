@@ -35,11 +35,15 @@ After growing its patch, the fairy SHALL stay for `fertilegrounds:fairy_linger_s
 - **THEN** the fairy flies away right after growing the patch
 
 ### Requirement: Shy around players
-While flying to its crop or lingering, if a player who is not sneaking comes within 4 blocks, the fairy SHALL dart to a spot at least 6 blocks from that player and within 8 blocks of its crop, then resume. A sneaking player SHALL NOT scare it. Shyness SHALL NOT delay the growth dance.
+While flying to its crop or lingering, if a player who is not sneaking comes within 4 blocks, the fairy SHALL dart to a spot at least 6 blocks from that player and within 8 blocks of its crop, then resume. A dart SHALL reach about 4.4 blocks a second, faster than a walking player (4.3). A sneaking player SHALL NOT scare it. Shyness SHALL NOT delay the growth dance.
 
 #### Scenario: Running up
 - **WHEN** a player sprints toward a lingering fairy
 - **THEN** the fairy darts away with a soft whoosh before the player gets within reach
+
+#### Scenario: Walking after it
+- **WHEN** a player walks after a darting fairy without sneaking
+- **THEN** the fairy pulls away from them
 
 #### Scenario: Sneaking up
 - **WHEN** a player sneaks to 1 block from a lingering fairy
