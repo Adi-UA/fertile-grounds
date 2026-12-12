@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        loader: [fabric, neoforge, forge]
+        loader: [fabric, forge]
     steps:
       - name: checkout repository
         uses: actions/checkout@v6
