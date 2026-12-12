@@ -47,6 +47,14 @@ public class BeanFairy extends PathfinderMob {
   /** Where a Fairy Grove builder flies, or null for a fairy on a crop visit. */
   @Nullable private Vec3 groveTarget;
 
+  /**
+   * In-air push per tick while darting from a player. Vanilla's 0.02 tops out at 1.7 blocks a
+   * second, which a walking player (4.3) catches; this reaches about 4.4.
+   */
+  private static final float DART_FLYING_SPEED = 0.053F;
+
+  private boolean darting;
+
   public BeanFairy(final EntityType<? extends BeanFairy> type, final Level level) {
     super(type, level);
     // Flies like vanilla's Allay: steers straight to a point and hovers there.
@@ -116,6 +124,17 @@ public class BeanFairy extends PathfinderMob {
 
   public void setGroveTarget(final Vec3 target) {
     this.groveTarget = target;
+  }
+
+  /** Sets whether the fairy is darting away from a player, which makes it fly faster. */
+  void setDarting(final boolean darting) {
+    this.darting = darting;
+  }
+
+  /** Flies faster while darting, so a walking player can't catch it without sneaking. */
+  @Override
+  protected float getFlyingSpeed() {
+    return this.darting ? DART_FLYING_SPEED : super.getFlyingSpeed();
   }
 
   public static AttributeSupplier.Builder createAttributes() {
