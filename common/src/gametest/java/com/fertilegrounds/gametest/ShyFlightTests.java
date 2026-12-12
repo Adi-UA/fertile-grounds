@@ -50,7 +50,6 @@ public class ShyFlightTests {
       structure = "fertilegrounds:empty_medium",
       environment = "fertilegrounds:no_random_ticks",
       skyAccess = true,
-      padding = 8,
       maxTicks = 600)
   public void fairyDartOutpacesAWalkingPlayer(final GameTestHelper helper) {
     TestSupport.plantWheat(helper, CROP);
