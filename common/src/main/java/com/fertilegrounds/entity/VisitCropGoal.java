@@ -241,6 +241,7 @@ class VisitCropGoal extends Goal {
             new ShyFlight.Point(
                 this.target.getX() + 0.5, this.target.getY(), this.target.getZ() + 0.5));
     this.dartTicks = DART_TICKS;
+    this.fairy.setDarting(true);
     this.fairy.playSound(SoundEvents.ALLAY_THROW, 0.5F, 1.2F);
     sparkle(ParticleTypes.END_ROD, 3);
     return true;
@@ -248,6 +249,7 @@ class VisitCropGoal extends Goal {
 
   private void dart() {
     this.dartTicks--;
+    this.fairy.setDarting(this.dartTicks > 0);
     if (this.dartTarget != null) {
       this.fairy
           .getMoveControl()
