@@ -84,10 +84,11 @@ public class ShyFlightTests {
           helper.assertTrue(
               grownAt.get() >= 0
                   && helper.getTick() >= grownAt.get() + LINGER_START_TICKS + WATCH_TICKS / 2,
-              "the fairy has darted for a full dart");
+              Component.literal("the fairy has darted for a full dart"));
           helper.assertTrue(
               fastest.get() > WALK_BLOCKS_PER_TICK,
-              "dart top speed " + fastest.get() * 20 + " blocks/s beats walking (4.3)");
+              Component.literal(
+                  "dart top speed " + fastest.get() * 20 + " blocks/s beats walking (4.3)"));
           player.leave();
         });
   }
