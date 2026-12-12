@@ -51,7 +51,7 @@ public class BeanFairy extends PathfinderMob {
    * In-air push per tick while darting from a player. Vanilla's 0.02 tops out at 1.7 blocks a
    * second, which a walking player (4.3) catches; this reaches about 4.4.
    */
-  private static final float DART_FLYING_SPEED = 0.053F;
+  private static final float DART_FLYING_SPEED = 0.054F;
 
   private boolean darting;
 
